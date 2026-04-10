@@ -1,0 +1,61 @@
+{
+  "DFIntTaskSchedulerTargetFps": 240,
+  "DFFlagSkipHighResolutiontextureMipsOnLowMemoryDevices": true,
+  "DFFlagSkipHighResolutiontextureMipsOnLowMemoryDevices2": true,
+  "DFStringAllowedPublicFlags": true,
+
+
+  "FFlagDisablePostFx": true,
+
+  "FFlagDisableHDR": true,
+  "FFlagDebugDisableParticles": true,
+  "FFlagDebugGraphicsPreferVulkan": true,
+  "FFlagDebugGraphicsPreferOpenGL": false,
+
+  "FFlagDebugDisableCubemapFiltering": true,
+  "FIntTextureAnisotropy": 0,
+  "FIntRenderSkyboxResolution": 16,
+
+  "FFlagDebugEnableStreamingMinigameOptimizations": true,
+  "FFlagDebugSkipWaterReflections": true,
+  "FFlagDebugDisableBloom": true,
+  "FFlagDebugDisableShadows": true,
+
+   "DFIntCSGLevelOfDetailSwitchingDistance": false,
+  "DFIntCSGLevelOfDetailSwitchingDistanceL12": false,
+  "DFIntCSGLevelOfDetailSwitchingDistanceL23": false,
+  "DFIntCSGLevelOfDetailSwitchingDistanceL34": false,
+
+  "FFlagHandleAltEnterFullscreenManually": false,
+  "DFFlagTextureQualityOverrideEnabled": false,
+ 
+  "DFIntTextureQualityOverride": false,
+
+
+  "FIntDebugForceMSAASamples": true,
+  "DFFlagDisableDPIScale": true,
+
+  
+  "FFlagDebugGraphicsDisableDirect3D11": true,
+  "FFlagDebugGraphicsPreferD3D11": false,
+
+  "FFlagDebugGraphicsPreferD3D11FL10": true,
+  "FFlagGraphicsEnableD3D10Compute": true,
+  "FFlagDebugSkyGray": true,
+  "DFFlagDebugPauseVoxelizer": false,
+
+  "DFIntDebugFRMQualityLevelOverride": false,
+  "FIntFRMMinGrassDistance": 180,
+
+
+  "FIntGrassMovementReducedMotionFactor": 1.0,
+
+  "FFlagDebugDisableSunRays": true,
+  "FFlagDebugDisableDepthOfField": true,
+  "FFlagDebugDisableAntiAliasing": true,
+  "FFlagDebugDisableTransparency": true,
+
+  "FFlagDebugRenderForceLowQuality": true,
+  "FFlagDebugRenderDisableDistanceCulling": false,
+  "FFlagDebugRenderDisableLod": true
+}

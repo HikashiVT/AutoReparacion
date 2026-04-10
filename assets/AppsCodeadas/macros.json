@@ -1,0 +1,58 @@
+[
+    {
+        "name": "macro1",
+        "hotkey": "d",
+        "events": [
+            {
+                "type": "key",
+                "key": "a",
+                "time": 0.11339044570922852
+            },
+            {
+                "type": "key",
+                "key": "d",
+                "time": 0.12868666648864746
+            },
+            {
+                "type": "key",
+                "key": "s",
+                "time": 0.13665151596069336
+            },
+            {
+                "type": "key",
+                "key": "d",
+                "time": 0.2568013668060303
+            },
+            {
+                "type": "key",
+                "key": "a",
+                "time": 0.34498000144958496
+            },
+            {
+                "type": "key",
+                "key": "d",
+                "time": 0.44876861572265625
+            },
+            {
+                "type": "key",
+                "key": "s",
+                "time": 0.49681735038757324
+            },
+            {
+                "type": "key",
+                "key": "a",
+                "time": 0.5046083927154541
+            },
+            {
+                "type": "click",
+                "x": 650,
+                "y": 482,
+                "time": 0.5908520221710205
+            }
+        ],
+        "speed": 1,
+        "active": true,
+        "loop": false,
+        "running": false
+    }
+]

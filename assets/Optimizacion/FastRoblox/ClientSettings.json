@@ -1,0 +1,18 @@
+{
+  "DFIntTaskSchedulerTargetFps": 9999,
+
+  "FFlagDebugDisableShadows": true,
+  "FFlagDebugDisablePostFX": true,
+  "FFlagDebugDisableBloom": true,
+  "FFlagDebugDisableSunRays": true,
+  "FFlagDebugDisableDepthOfField": true,
+  "FFlagDebugDisableAntiAliasing": true,
+  "FFlagDebugDisableTransparency": true,
+
+  "FFlagDebugRenderForceLowQuality": true,
+  "FFlagDebugRenderDisableDistanceCulling": false,
+  "FFlagDebugRenderDisableLod": true,
+
+  "FFlagDebugGraphicsDisableDirect3D11": true,
+  "FFlagDebugGraphicsPreferVulkan": false
+}
